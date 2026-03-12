@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap');
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vw 3vw;
+
+}
+nav #nav-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav #nav-items a{
+    color: white;
+    background-color: #5bb2e1;
+    padding: 2vh 2vh;
+    border: 1px solid black;
+    margin: 0 2vh;
+    border-radius: 50px;
+    text-decoration: none;
+}
